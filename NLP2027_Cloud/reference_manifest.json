@@ -1,0 +1,12 @@
+{
+  "BCCWJ": {
+    "filename": "BCCWJ_frequencylist_suw_ver1_0.tsv",
+    "url": "https://repository.ninjal.ac.jp/record/3234/files/BCCWJ_frequencylist_suw_ver1_0.zip",
+    "sha256": "abdc1e9b1a4618cd4662f4d1469e62cab082167afb526267da4c7919d8d69801"
+  },
+  "CEJC": {
+    "filename": "2_cejc_frequencylist_token.tsv",
+    "url": "https://www2.ninjal.ac.jp/conversation/cejc-monitor/data/CEJC語彙表_語彙素のみ_語形別_ver202201.zip",
+    "sha256": "4a2d5e2636a5bff07c0fbbb1c088c66fc9171262847fc479381a7a93feadb439"
+  }
+}
