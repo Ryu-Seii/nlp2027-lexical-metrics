@@ -3,3 +3,4 @@ pandas==2.2.3
 numpy==1.26.4
 mecab-python3==1.0.10
 unidic-lite==1.0.8
+pyarrow==19.0.1
